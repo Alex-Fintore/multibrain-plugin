@@ -1,0 +1,12 @@
+{
+  "name": "multibrain",
+  "description": "Three-agent brainstorming: Claude + Codex + Gemini debate your topic across 3 rounds. No API keys required — uses CLI auth.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alex-Fintore"
+  },
+  "homepage": "https://github.com/Alex-Fintore/multibrain-plugin",
+  "repository": "https://github.com/Alex-Fintore/multibrain-plugin",
+  "license": "MIT",
+  "keywords": ["brainstorming", "multi-agent", "codex", "gemini", "debate", "ideas", "second-brain"]
+}
